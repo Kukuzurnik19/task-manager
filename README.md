@@ -11,9 +11,9 @@
 
 ## Требования
 
-- Node.js 20+
-- PostgreSQL 16+
-- Python 3.9+ (только для экспорта в CSV)
+- Node.js v.20+
+- PostgreSQL v.16+
+- Python v.3.9+ (только для экспорта в CSV)
 - Docker Desktop - для запуска в контейнерах
 
 ## REST API
@@ -62,7 +62,7 @@ task-manager/
 
 При запуске через Docker, контейнер с базой работает на порту `5433`, локальная база остаётся на `5432`.
 
-**Команда для запуска сайта:** `docker compose up --build`
+Введите команду для запуска сайта (через терминал, необходимо быть в корне проекта): `docker compose up --build`
 
 Поднимутся три контейнера:
 
@@ -80,7 +80,7 @@ task-manager/
 
 1. Создайте базу `task_manager` в pgAdmin.
 2. Выполните в ней содержимое `database/init.sql`.
-3. В файле `backend/.env` укажите свой пароль от PostgreSQL в поле `DB_PASSWORD`.
+3. Создайте файл `.env` в папке `backened`, вставьте в него содержимое файла `.env.example` и укажите свой пароль от PostgreSQL в поле `DB_PASSWORD`.
 4. Откройте терминал и выполните запросы для запуска сервера:
    - cd backend
    - npm install
